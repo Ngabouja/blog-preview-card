@@ -59,6 +59,10 @@ h1:hover {
 	width: 45%;
 }
 
+.p4 {
+    font-weight: 800;
+}
+
 div {
 	display: flex;
 	flex-direction: row;
